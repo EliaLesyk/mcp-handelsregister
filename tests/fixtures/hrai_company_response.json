@@ -1,0 +1,57 @@
+{
+  "entity_id": "abc123",
+  "name": "Muster GmbH",
+  "legal_form_name": "Gesellschaft mit beschraenkter Haftung",
+  "status": "aktiv",
+  "is_active": true,
+  "purpose": "Entwicklung und Vertrieb von Software",
+  "registration": {
+    "court": "Amtsgericht Muenchen",
+    "register_number": "123456",
+    "register_type": "HRB",
+    "registration_date": "2020-01-15"
+  },
+  "address": {
+    "street": "Musterstrasse 1",
+    "postal_code": "80331",
+    "city": "Muenchen"
+  },
+  "formatted_address": "Musterstrasse 1, 80331 Muenchen",
+  "capital": {
+    "amount": "25000.00",
+    "currency": "EUR",
+    "type": "Stammkapital"
+  },
+  "current_related_persons": [
+    {
+      "name": "Max Mustermann",
+      "role": {
+        "de": {"long": "Geschaeftsfuehrer", "short": "GF"},
+        "en": {"long": "Managing Director", "short": "MD"}
+      },
+      "start_date": "2020-01-15",
+      "city": "Muenchen"
+    },
+    {
+      "name": "Erika Musterfrau",
+      "role": {
+        "de": {"long": "Prokuristin", "short": "Prok"},
+        "en": {"long": "Authorized Signatory", "short": "Proc"}
+      },
+      "start_date": "2021-06-01",
+      "city": "Augsburg"
+    }
+  ],
+  "past_related_persons": [
+    {
+      "name": "Hans Altmann",
+      "role": {
+        "de": {"long": "Geschaeftsfuehrer", "short": "GF"},
+        "en": {"long": "Managing Director", "short": "MD"}
+      },
+      "start_date": "2018-03-01",
+      "end_date": "2020-01-14",
+      "city": "Berlin"
+    }
+  ]
+}

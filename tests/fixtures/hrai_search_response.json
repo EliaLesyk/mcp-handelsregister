@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "entity_id": "abc123",
+      "name": "Muster GmbH",
+      "legal_form_name": "Gesellschaft mit beschraenkter Haftung",
+      "status": "aktiv",
+      "registration": {
+        "court": "Amtsgericht Muenchen",
+        "register_number": "123456",
+        "register_type": "HRB"
+      },
+      "address": {
+        "street": "Musterstrasse 1",
+        "postal_code": "80331",
+        "city": "Muenchen"
+      }
+    },
+    {
+      "entity_id": "def456",
+      "name": "Muster AG",
+      "legal_form_name": "Aktiengesellschaft",
+      "status": "aktiv",
+      "registration": {
+        "court": "Amtsgericht Frankfurt am Main",
+        "register_number": "789012",
+        "register_type": "HRB"
+      },
+      "address": {
+        "street": "Zeil 42",
+        "postal_code": "60313",
+        "city": "Frankfurt am Main"
+      }
+    }
+  ]
+}

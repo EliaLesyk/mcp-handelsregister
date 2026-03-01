@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "handelsregister": {
+      "command": "uv",
+      "args": [
+        "--directory", "/DEIN/PFAD/ZU/mcp-handelsregister",
+        "run", "python", "-m", "mcp_handelsregister.server"
+      ],
+      "env": {
+        "HR_OPENREGISTER_API_KEY": "dein_openregister_key_hier"
+      }
+    }
+  }
+}

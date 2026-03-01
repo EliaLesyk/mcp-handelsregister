@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-handelsregister"
+version = "0.1.0"
+description = "MCP-Server fuer den Zugriff auf das deutsche Handelsregister - Unternehmenssuche, HR-Auszuege und Firmendaten"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Elina Lesyk" },
+]
+keywords = ["mcp", "handelsregister", "german-companies", "steuerberater", "commercial-register"]
+
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.0.0",
+    "beautifulsoup4>=4.12.0",
+    "openregister-sdk>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.0",
+    "respx>=0.21.0",
+    "ruff>=0.3.0",
+]
+
+[project.scripts]
+mcp-handelsregister = "mcp_handelsregister.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_handelsregister"]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
